@@ -1,7 +1,6 @@
 class Solution {
     public void moveZeroes(int[] nums) {
-       
-
+        
         int n = nums.length;
         int nonzeroIndex = 0;
 
@@ -15,6 +14,5 @@ class Solution {
         for (int i = nonzeroIndex; i < n; i++) {
             nums[i] = 0;
         }
-        
     }
 }
